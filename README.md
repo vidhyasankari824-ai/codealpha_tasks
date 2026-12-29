@@ -51,7 +51,7 @@ Completed
 ## 📸 Project Screenshots
 
 ### Homepage
-![SHOPIFY Register](public/register.png.png)
+![SHOPIFY Homepage](public/homepage.png.png)
 
 ## Login Page
 ![SHOPIFY Login](public/login.png.png)
