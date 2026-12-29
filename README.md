@@ -48,3 +48,13 @@ CodeAlpha – Full Stack Development Internship
 📌 Project Status
 
 Completed
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](public/homepage.png)
+
+### Login Page
+![Login](public/login.png)
+
+### Register Page
+![Register](public/register.png)
