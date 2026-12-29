@@ -53,8 +53,8 @@ Completed
 ### Homepage
 ![SHOPIFY Register](public/register.png.png)
 
-### Login Page
-![Login](public/login.png)
+## Login Page
+![SHOPIFY Login](public/login.png.png)
 
-### Register Page
-![Register](public/register.png)
+## Register Page
+![SHOPIFY Register](public/register.png.png)
